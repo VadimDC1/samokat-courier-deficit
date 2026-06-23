@@ -1,0 +1,13 @@
+# Данные соревнования не выкладываем (принадлежат организаторам)
+*.csv
+
+# Служебные файлы Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Системное
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
